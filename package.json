@@ -1,0 +1,25 @@
+{
+  "name": "log-ingestor-query-interface",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "High-throughput log ingestion and query interface using Node.js, Express, React, and Elasticsearch.",
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "dev": "node scripts/dev.js",
+    "dev:backend": "npm run dev --workspace backend",
+    "dev:frontend": "npm run dev --workspace frontend",
+    "start": "npm run start --workspace backend",
+    "build": "npm run build --workspace frontend",
+    "seed": "node scripts/loadLogs.js",
+    "generate": "node scripts/generateLogs.js",
+    "lint": "npm run lint --workspaces --if-present"
+  },
+  "devDependencies": {},
+  "engines": {
+    "node": ">=20"
+  }
+}
